@@ -1,0 +1,38 @@
+You are tasked with redesigning the website at https://www.mwaresys.com to create a modern, visually appealing, and SEO-optimized website that rewrite the exact existing textual content and current color scheme. The redesign must focus on enhancing the user experience through a clean, responsive layout and improved navigation while integrating the specified insurance-related keywords succinctly for strong SEO performance.
+
+Key Requirements:
+- Focus of the website will be on Insurance Brokers Software
+Details for Insurance Brokers Software at following url:
+https://www.mwaresys.com/insurance-brokers-software.html
+
+- rewrite curent textual content.
+- Preserve the existing color scheme throughout the new design.
+- Update the header and footer to create a cohesive and contemporary look that aligns with the new design.
+- Ensure the design is fully responsive and mobile-friendly, compatible with all device types.
+- Optimize the website structure and metadata to support SEO, targeting keywords including but not limited to Insurance Software, Insurance App, Insurance Company Software Development, Insurance Brokers Software, and Insurance Agency IA Automation.
+- Implement modern design principles emphasizing minimalism, accessibility, and user experience.
+
+Steps:
+1. Analyze the current website structure, content arrangement, navigation, and design elements.
+2. Research current web design trends suitable for corporate software websites, focusing on clarity, responsiveness, and speed.
+3. Redesign the site layout incorporating a clean and intuitive navigation system; ensure the header and footer integrate seamlessly and enhance usability.
+4. Integrate the approved keywords naturally within metadata, headings, and content structure without altering the actual site text.
+5. Create wireframes or mock-ups illustrating the new design for each key page or section.
+6. Summarize key enhancements, particularly improvements in usability, accessibility, and SEO compared to the original design.
+
+Output Format:
+- A detailed description of the redesign approach: covering layout changes, design elements, color retention, and UX improvements.
+- Wireframes or visual mock-ups exemplifying the new header, footer, and main page layouts, using placeholders where appropriate (e.g., [Header Design Example]).
+- A written summary detailing usability improvements and how SEO has been optimized through keyword integration and site structure.
+
+Examples:
+- "Before and after" style design comparisons using mock-ups to highlight visual and functional changes.
+- Wireframes with clear annotations showing new navigation and responsive adjustments.
+
+Notes:
+- rewrite any website textual content.
+- Follow accessibility standards (e.g., color contrast, keyboard navigation).
+- Emphasize simplicity, clarity, and mobile responsiveness.
+- Treat the header and footer as critical areas for brand cohesion and user engagement.
+
+Respond with a comprehensive, structured redesign plan and illustrative materials as specified.
