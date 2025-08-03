@@ -1,8 +1,8 @@
-# MWare Systems Insurance Brokers Software
+# Mindware Systems Insurance Brokers Software
 
 ## Overview
 
-This project is a web application for MWare Systems, a company that provides insurance brokers software solutions. The application is built using a modern tech stack with a React frontend and Express backend. It features a marketing website with lead generation capabilities through a contact form that is stored in a database.
+This project is a web application for Mindware Systems, a company that provides insurance brokers software solutions. The application is built using a modern tech stack with a React frontend and Express backend. It features a marketing website with lead generation capabilities through a contact form that is stored in a database.
 
 ## User Preferences
 

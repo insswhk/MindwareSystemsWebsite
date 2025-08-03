@@ -9,7 +9,7 @@ const Footer = () => {
           {/* Column 1: Logo & About */}
           <div>
             <div className="flex items-center mb-4">
-              <span className="text-2xl font-bold text-white">MWare Systems</span>
+              <span className="text-2xl font-bold text-white">Mindware Systems</span>
             </div>
             <p className="text-gray-300 mb-4">
               Leading provider of comprehensive Insurance Software solutions for brokers and agencies.
@@ -125,7 +125,7 @@ const Footer = () => {
             </Link>
           </div>
           <p className="mt-8 md:mt-0 md:order-1 text-sm text-gray-300">
-            &copy; {new Date().getFullYear()} MWare Systems, Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} Mindware Systems, Inc. All rights reserved.
           </p>
         </div>
       </div>

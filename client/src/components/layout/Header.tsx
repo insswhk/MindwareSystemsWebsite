@@ -25,7 +25,7 @@ const Header = () => {
           <div className="flex-shrink-0 flex items-center">
             <Link href="/">
               <a className="flex items-center">
-                <span className="text-primary font-heading font-bold text-xl">MWare Systems</span>
+                <span className="text-primary font-heading font-bold text-xl">Mindware Systems</span>
               </a>
             </Link>
           </div>

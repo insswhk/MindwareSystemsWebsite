@@ -28,7 +28,7 @@ const TestimonialCard = ({ quote, name, title }: TestimonialCardProps) => (
 const TestimonialsSection = () => {
   const testimonials = [
     {
-      quote: "MWare's Insurance Brokers Software has revolutionized how we manage our clients and policies. The automation features alone have saved us countless hours of administrative work.",
+      quote: "Mindware's Insurance Brokers Software has revolutionized how we manage our clients and policies. The automation features alone have saved us countless hours of administrative work.",
       name: "Sarah Johnson",
       title: "CEO, Johnson Insurance Brokers"
     },
@@ -38,7 +38,7 @@ const TestimonialsSection = () => {
       title: "Operations Director, Global Insurance Services"
     },
     {
-      quote: "The implementation was smooth, and the support team has been exceptional. MWare truly understands the unique challenges of insurance brokers and has built a solution that addresses our needs perfectly.",
+      quote: "The implementation was smooth, and the support team has been exceptional. Mindware truly understands the unique challenges of insurance brokers and has built a solution that addresses our needs perfectly.",
       name: "David Thompson",
       title: "Managing Partner, Thompson & Associates"
     }

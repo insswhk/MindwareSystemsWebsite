@@ -4,7 +4,7 @@ import "./index.css";
 import { ThemeProvider } from "@/components/ui/theme-provider";
 
 createRoot(document.getElementById("root")!).render(
-  <ThemeProvider defaultTheme="light" storageKey="mware-theme">
+  <ThemeProvider defaultTheme="light" storageKey="mindware-theme">
     <App />
   </ThemeProvider>
 );

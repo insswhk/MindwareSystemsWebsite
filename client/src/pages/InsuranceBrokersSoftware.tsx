@@ -11,18 +11,18 @@ const InsuranceBrokersSoftware = () => {
   return (
     <>
       <Helmet>
-        <title>Insurance Brokers Software | MWare Systems</title>
-        <meta name="description" content="Optimize your insurance brokerage with MWare's comprehensive Insurance Brokers Software. Streamline policy management, automate workflows, and enhance client experience." />
+        <title>Insurance Brokers Software | Mindware Systems</title>
+        <meta name="description" content="Optimize your insurance brokerage with Mindware's comprehensive Insurance Brokers Software. Streamline policy management, automate workflows, and enhance client experience." />
         <meta name="keywords" content="Insurance Brokers Software, Insurance Software, Insurance Agency IA Automation, Insurance Management System" />
         
         {/* Open Graph Tags */}
-        <meta property="og:title" content="Insurance Brokers Software | MWare Systems" />
+        <meta property="og:title" content="Insurance Brokers Software | Mindware Systems" />
         <meta property="og:description" content="Optimize your insurance brokerage with our comprehensive software solutions." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.mwaresys.com/insurance-brokers-software" />
+        <meta property="og:url" content="https://www.mindwaresys.com/insurance-brokers-software" />
         
         {/* Additional SEO tags */}
-        <link rel="canonical" href="https://www.mwaresys.com/insurance-brokers-software" />
+        <link rel="canonical" href="https://www.mindwaresys.com/insurance-brokers-software" />
       </Helmet>
       
       <main>

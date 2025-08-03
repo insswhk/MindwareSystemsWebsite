@@ -75,7 +75,7 @@ const ContactSection = () => {
               </div>
               <div className="flex items-center">
                 <Mail className="text-primary mr-2 h-5 w-5" />
-                <span className="text-gray-700">info@mwaresys.com</span>
+                <span className="text-gray-700">info@mindwaresys.com</span>
               </div>
             </div>
           </div>

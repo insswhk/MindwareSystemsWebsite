@@ -13,18 +13,18 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>MWare Systems - Comprehensive Insurance Brokers Software Solutions</title>
-        <meta name="description" content="MWare offers cutting-edge Insurance Brokers Software, Insurance App solutions, and Insurance Agency IA Automation to optimize your operations." />
+        <title>Mindware Systems - Comprehensive Insurance Brokers Software Solutions</title>
+        <meta name="description" content="Mindware offers cutting-edge Insurance Brokers Software, Insurance App solutions, and Insurance Agency IA Automation to optimize your operations." />
         <meta name="keywords" content="Insurance Software, Insurance App, Insurance Company Software Development, Insurance Brokers Software, Insurance Agency IA Automation" />
         
         {/* Open Graph Tags */}
-        <meta property="og:title" content="MWare Systems - Insurance Brokers Software" />
+        <meta property="og:title" content="Mindware Systems - Insurance Brokers Software" />
         <meta property="og:description" content="Transform your insurance brokerage with our advanced software solutions." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.mwaresys.com" />
+        <meta property="og:url" content="https://www.mindwaresys.com" />
         
         {/* Additional SEO tags */}
-        <link rel="canonical" href="https://www.mwaresys.com" />
+        <link rel="canonical" href="https://www.mindwaresys.com" />
       </Helmet>
       <main>
         <HeroSection />
