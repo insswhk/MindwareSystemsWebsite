@@ -4,6 +4,13 @@ import { useMobile } from '@/hooks/use-mobile';
 import { Button } from '@/components/ui/button';
 import { Menu, ChevronDown, X } from 'lucide-react';
 
+const scrollToSection = (sectionId: string) => {
+  const element = document.getElementById(sectionId);
+  if (element) {
+    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+};
+
 const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [solutionsMenuOpen, setSolutionsMenuOpen] = useState(false);
@@ -56,21 +63,24 @@ const Header = () => {
                 </div>
               </div>
             </div>
-            <Link href="/#about">
-              <a className="text-gray-700 hover:text-primary px-1 pt-1 font-medium">
-                About Us
-              </a>
-            </Link>
-            <Link href="/#benefits">
-              <a className="text-gray-700 hover:text-primary px-1 pt-1 font-medium">
-                Resources
-              </a>
-            </Link>
-            <Link href="/#contact">
-              <a className="text-gray-700 hover:text-primary px-1 pt-1 font-medium">
-                Contact
-              </a>
-            </Link>
+            <button
+              onClick={() => scrollToSection('about')}
+              className="text-gray-700 hover:text-primary px-1 pt-1 font-medium"
+            >
+              About Us
+            </button>
+            <button
+              onClick={() => scrollToSection('benefits')}
+              className="text-gray-700 hover:text-primary px-1 pt-1 font-medium"
+            >
+              Resources
+            </button>
+            <button
+              onClick={() => scrollToSection('contact')}
+              className="text-gray-700 hover:text-primary px-1 pt-1 font-medium"
+            >
+              Contact
+            </button>
           </nav>
           
           {/* Mobile menu button */}
@@ -87,11 +97,12 @@ const Header = () => {
           
           {/* CTA Button */}
           <div className="hidden md:flex items-center">
-            <Link href="/#contact">
-              <a className="ml-8 inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary-dark transition-all">
-                Request Demo
-              </a>
-            </Link>
+            <button
+              onClick={() => scrollToSection('contact')}
+              className="ml-8 inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary-dark transition-all"
+            >
+              Request Demo
+            </button>
           </div>
         </div>
       </div>
@@ -125,20 +136,42 @@ const Header = () => {
                 </div>
               )}
             </div>
-            <Link href="/#about">
-              <a className="text-gray-700 font-medium block">About Us</a>
-            </Link>
-            <Link href="/#benefits">
-              <a className="text-gray-700 font-medium block">Resources</a>
-            </Link>
-            <Link href="/#contact">
-              <a className="text-gray-700 font-medium block">Contact</a>
-            </Link>
-            <Link href="/#contact">
-              <a className="inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary-dark transition-all w-full text-center">
-                Request Demo
-              </a>
-            </Link>
+            <button
+              onClick={() => {
+                scrollToSection('about');
+                setMobileMenuOpen(false);
+              }}
+              className="text-gray-700 font-medium block w-full text-left"
+            >
+              About Us
+            </button>
+            <button
+              onClick={() => {
+                scrollToSection('benefits');
+                setMobileMenuOpen(false);
+              }}
+              className="text-gray-700 font-medium block w-full text-left"
+            >
+              Resources
+            </button>
+            <button
+              onClick={() => {
+                scrollToSection('contact');
+                setMobileMenuOpen(false);
+              }}
+              className="text-gray-700 font-medium block w-full text-left"
+            >
+              Contact
+            </button>
+            <button
+              onClick={() => {
+                scrollToSection('contact');
+                setMobileMenuOpen(false);
+              }}
+              className="inline-flex items-center justify-center px-4 py-2 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary-dark transition-all w-full text-center"
+            >
+              Request Demo
+            </button>
           </div>
         </div>
       )}
