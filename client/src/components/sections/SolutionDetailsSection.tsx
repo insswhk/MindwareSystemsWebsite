@@ -11,7 +11,7 @@ const SolutionDetailsSection = () => {
   ];
 
   return (
-    <section className="py-16 bg-white overflow-hidden">
+    <section id="about" className="py-16 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
           <div className="order-2 lg:order-1 mt-10 lg:mt-0">

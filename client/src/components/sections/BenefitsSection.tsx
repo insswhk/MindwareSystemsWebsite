@@ -47,7 +47,7 @@ const BenefitsSection = () => {
   ];
 
   return (
-    <section className="py-16 bg-secondary bg-opacity-10">
+    <section id="benefits" className="py-16 bg-secondary bg-opacity-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold font-heading text-primary sm:text-4xl">The Benefits of Our Insurance Software</h2>

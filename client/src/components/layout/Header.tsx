@@ -56,13 +56,13 @@ const Header = () => {
                 </div>
               </div>
             </div>
-            <Link href="/">
-              <a className={`${isActive('/about') ? 'text-primary border-b-2 border-primary' : 'text-gray-700 hover:text-primary'} px-1 pt-1 font-medium`}>
+            <Link href="/#about">
+              <a className="text-gray-700 hover:text-primary px-1 pt-1 font-medium">
                 About Us
               </a>
             </Link>
-            <Link href="/">
-              <a className={`${isActive('/resources') ? 'text-primary border-b-2 border-primary' : 'text-gray-700 hover:text-primary'} px-1 pt-1 font-medium`}>
+            <Link href="/#benefits">
+              <a className="text-gray-700 hover:text-primary px-1 pt-1 font-medium">
                 Resources
               </a>
             </Link>
@@ -125,10 +125,10 @@ const Header = () => {
                 </div>
               )}
             </div>
-            <Link href="/">
+            <Link href="/#about">
               <a className="text-gray-700 font-medium block">About Us</a>
             </Link>
-            <Link href="/">
+            <Link href="/#benefits">
               <a className="text-gray-700 font-medium block">Resources</a>
             </Link>
             <Link href="/#contact">
